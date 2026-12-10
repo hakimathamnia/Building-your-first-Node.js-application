@@ -1,0 +1,29 @@
+{
+  "name": "building-your-first-nodejs-application",
+  "version": "1.0.0",
+  "description": "Node.js exercises with built-in (fs), local and third-party (nodemailer) modules",
+  "main": "main.js",
+  "scripts": {
+    "read": "node readFile.js",
+    "report": "node main.js",
+    "email": "node emailSender.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "keywords": [
+    "nodejs",
+    "fs",
+    "modules",
+    "nodemailer"
+  ],
+  "author": "Hakim Athamnia",
+  "license": "MIT",
+  "dependencies": {
+    "nodemailer": "^10.6.6"
+  },
+  "devDependencies": {
+    "smtp-server": "^3.21.11"
+  }
+}
